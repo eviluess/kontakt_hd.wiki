@@ -11,6 +11,15 @@
 
 #History and Downloads
 
+2016.10.04
+ Download:
+ [360Yunpan](http://yunpan.cn/cAuxnyraPNcrJ) Passcode:9624
+
+ * Update Kontakt to v5.6.0 (R2R) / Kontakt 5更新到5.6.0
+ * Kontakt 5.5.1 is kept, because 5.6.0 is not fully tested / 留有5.5.1，因为5.6.0并未完美测试过
+ * R2R Register Tools is integrated / 集成了R2R的十全大补丸注册机
+ * General VST Folder is prompted for lazy peoples / 自动提示了常规的VST路径为了懒死的人们
+
 2014.11.18
  Download:
  [360Yunpan](http://yunpan.cn/cAuxnyraPNcrJ) Passcode:9624
