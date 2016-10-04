@@ -12,6 +12,7 @@
 #History and Downloads
 
 2016.10.04
+
  Download:
  [360Yunpan](http://yunpan.cn/cAuxnyraPNcrJ) Passcode:9624
 
@@ -20,9 +21,10 @@
  * R2R Register Tools is integrated / 集成了R2R的十全大补丸注册机
  * General VST Folder is prompted for lazy peoples / 自动提示了常规的VST路径为了懒死的人们
  * Options explanations are easier to understand / 提示信息更容易理解
-
+ * Check .\Kontakt5\vstvar for your desired Kontakt 5 versions / 到.\Kontakt5\vstvar文件夹中找你要的K5版本
 
 2016.05.08
+
  Download:
  [360Yunpan](http://pan.baidu.com/s/1o8tpALs) Passcode: ri8o
 
@@ -31,6 +33,7 @@
  * Kontakt 5.3.1 is included for XP users / 对于XP用户，还能装上Kontakt 5.3.1
 
 2014.11.18
+
  Download:
  [360Yunpan](http://yunpan.cn/cAuxnyraPNcrJ) Passcode: 9624
 
