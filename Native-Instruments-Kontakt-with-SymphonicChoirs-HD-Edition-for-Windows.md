@@ -3,7 +3,7 @@
 
 ##Intro
 
- * Kontakt 5.4.2 down to 1.5.3 can be present in one system / Kontakt 5.4.2到1.5.3都能同时装在一个系统上
+ * Kontakt 5.6.0 down to 1.5.3 can be present in one system / Kontakt 5.6.0到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
