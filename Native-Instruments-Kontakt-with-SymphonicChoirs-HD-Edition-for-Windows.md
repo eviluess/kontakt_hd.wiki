@@ -21,7 +21,7 @@
  * R2R Register Tools is integrated / 集成了R2R的十全大补丸注册机
  * General VST Folder is prompted for lazy peoples / 自动提示了常规的VST路径为了懒死的人们
  * Options explanations are easier to understand / 提示信息更容易理解
- * Check .\Kontakt5\vstvar for your desired Kontakt 5 versions / 到.\Kontakt5\vstvar文件夹中找你要的K5版本
+ * Copy files from .\Kontakt5\vstvar\xx to .\Kontakt5\VST64(32) as your desired version of Kontakt 5 / 到.\Kontakt5\vstvar\xx文件夹中复制你需要的K5版本到.\Kontakt5\VST64(32)作为你渴望的K5
 
 2016.05.08
 
