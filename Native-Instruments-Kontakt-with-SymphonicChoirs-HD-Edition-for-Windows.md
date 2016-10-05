@@ -14,7 +14,8 @@
 2016.10.04
 
  Download (Uploading....):
- [360Yunpan](http://yunpan.cn/cAuxnyraPNcrJ) Passcode:9624
+ [360Yunpan](http://pan.baidu.com/s/1cJw3Jg) Passcode: 7u1l
+
 
  * Update Kontakt to v5.6.0 (R2R) / Kontakt 5更新到5.6.0
  * Kontakt 5.5.1 is kept, because 5.6.0 is not fully tested / 留有5.5.1，因为5.6.0并未完美测试过
