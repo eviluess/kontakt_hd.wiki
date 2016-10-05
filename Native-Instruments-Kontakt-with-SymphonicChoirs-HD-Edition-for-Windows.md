@@ -30,7 +30,7 @@
  [360Yunpan](http://pan.baidu.com/s/1o8tpALs) Passcode: ri8o
 
  * Update Kontakt to v5.1.1 (Tracer) / Kontakt 5更新到5.5.1
- * Kontakt 5.5.2 is included, but 5.5.1 is activated for default / 包含5.5.2，但默认装的是5.5.1
+ * Kontakt 5.5.2 is included, but 5.5.1 is activated by default / 包含5.5.2，但默认装的是5.5.1
  * Kontakt 5.3.1 is included for XP users / 对于XP用户，还能装上Kontakt 5.3.1
 
 2014.11.18
