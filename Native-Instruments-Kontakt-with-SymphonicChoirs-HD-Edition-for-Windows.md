@@ -13,7 +13,7 @@
 
 2016.10.04
 
- Download (Uploading....):
+ Download:
  [360Yunpan](http://pan.baidu.com/s/1cJw3Jg) Passcode: 7u1l
 
 
