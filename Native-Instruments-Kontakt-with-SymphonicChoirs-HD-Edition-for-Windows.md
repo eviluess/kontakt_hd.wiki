@@ -3,13 +3,21 @@
 
 ##Intro
 
- * Kontakt 5.6.0 down to 1.5.3 can be present in one system / Kontakt 5.6.0到1.5.3都能同时装在一个系统上
+ * Kontakt 5.6.1 down to 1.5.3 can be present in one system / Kontakt 5.6.1到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
  
 
 #History and Downloads
+
+2016.10.21
+
+ Download:
+ [360Yunpan](http://pan.baidu.com/s/1mhSqj3M) Passcode: nzf6
+
+ * Update Kontakt to v5.6.1 (R2R) / Kontakt 5更新到5.6.1
+ * See below for other features (important) / 剩下的看下面（重要）
 
 2016.10.04
 
@@ -304,5 +312,4 @@ QQ： 1378820676
 方式B： 微信扫码
 
 ![感谢扫码捐助](https://github.com/eviluess/uem4lass/blob/master/mpay2eviluess.png)
-
 
