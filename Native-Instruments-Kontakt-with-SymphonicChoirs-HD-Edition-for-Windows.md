@@ -14,7 +14,7 @@
 2016.10.21
 
  Download:
- [360Yunpan](http://pan.baidu.com/s/1mhSqj3M) Passcode: nzf6 -- 该文件有问题，22日重传
+ [360Yunpan](http://pan.baidu.com/s/1pLGUWLt) Passcode: clea
 
  * Update Kontakt to v5.6.1 (R2R) / Kontakt 5更新到5.6.1
  * R2R Register Tools come with Kontakt v5.6.1 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.1一起发布的那个）
