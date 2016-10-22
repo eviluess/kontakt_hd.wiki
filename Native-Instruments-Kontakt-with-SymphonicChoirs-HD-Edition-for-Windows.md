@@ -14,7 +14,7 @@
 2016.10.21
 
  Download:
- [360Yunpan](http://pan.baidu.com/s/1pLGUWLt) Passcode: clea
+ [Baiduyun](http://pan.baidu.com/s/1pLGUWLt) Passcode: clea
 
  * Update Kontakt to v5.6.1 (R2R) / Kontakt 5更新到5.6.1
  * R2R Register Tools come with Kontakt v5.6.1 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.1一起发布的那个）
@@ -23,7 +23,7 @@
 2016.10.04
 
  Download:
- [360Yunpan](http://pan.baidu.com/s/1cJw3Jg) Passcode: 7u1l
+ [Baiduyun](http://pan.baidu.com/s/1cJw3Jg) Passcode: 7u1l
 
 
  * Update Kontakt to v5.6.0 (R2R) / Kontakt 5更新到5.6.0
@@ -36,7 +36,7 @@
 2016.05.08
 
  Download:
- [360Yunpan](http://pan.baidu.com/s/1o8tpALs) Passcode: ri8o
+ [Baiduyun](http://pan.baidu.com/s/1o8tpALs) Passcode: ri8o
 
  * Update Kontakt to v5.1.1 (Tracer) / Kontakt 5更新到5.5.1
  * Kontakt 5.5.2 is included, but 5.5.1 is activated by default / 包含5.5.2，但默认装的是5.5.1
@@ -45,14 +45,14 @@
 2014.11.18
 
  Download:
- [360Yunpan](http://yunpan.cn/cAuxnyraPNcrJ) Passcode: 9624
+ [Baiduyun](http://yunpan.cn/cAuxnyraPNcrJ) Passcode: 9624
 
  * Update Kontakt to v5.4.2 / Kontakt 5更新到5.4.2
 
 2014.11.15
 
  Download:
- [360Yunpan](http://yunpan.cn/cAdRyiDGRefQd) Passcode: c7ae
+ [Baiduyun](http://yunpan.cn/cAdRyiDGRefQd) Passcode: c7ae
 
  * Update Kontakt to v5.4.1 / Kontakt 5更新到5.4.1
  * Add 64-bit AAX support / 追加64位AAX支持
