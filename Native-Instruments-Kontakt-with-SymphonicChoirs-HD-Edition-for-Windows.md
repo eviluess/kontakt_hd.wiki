@@ -8,6 +8,9 @@
  * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
  
+#Important for Win10 or Surface / 你用Win10或Surface的一定要看
+
+When the setup halts, you should choose NO when it prompts cleaning existing installation. If it still halts, you have to delete the DXis in the folder kontakt2 / 遇到卡死的情况，就在清除旧版的地方选否；再不行的话，就到Kontakt2文件夹中删除那些DXi，我觉得大家应该都不用了，特别是用Win10和Surface那么高端的人群
 
 #History and Downloads
 
