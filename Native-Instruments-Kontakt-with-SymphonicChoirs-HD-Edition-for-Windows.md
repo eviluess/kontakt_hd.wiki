@@ -3,7 +3,7 @@
 
 ##Intro
 
- * Kontakt 5.6.1 down to 1.5.3 can be present in one system / Kontakt 5.6.1到1.5.3都能同时装在一个系统上
+ * Kontakt 5.6.5 down to 1.5.3 can be present in one system / Kontakt 5.6.5到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
@@ -14,13 +14,24 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
 #History and Downloads
 
+2017.2.5
+
+ Download:
+ Uploading....
+
+ * Update Kontakt to v5.6.1 (R2R) / Kontakt 5更新到5.6.1
+ * R2R Register Tools coming with Kontakt v5.6.5 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.5一起发布的那个）
+ * Fix the issue that closing Kontakt 5.6.x takes very long time and even causes the host application to freeze / 解决了Kontakt 5.6.x退出时拖延很久甚至整死宿主的问题
+ * See below for other features (important) / 剩下的看下面（重要）
+
+
 2016.10.21
 
  Download:
  [Baiduyun](http://pan.baidu.com/s/1pLGUWLt) Passcode: clea
 
  * Update Kontakt to v5.6.1 (R2R) / Kontakt 5更新到5.6.1
- * R2R Register Tools come with Kontakt v5.6.1 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.1一起发布的那个）
+ * R2R Register Tools coming with Kontakt v5.6.1 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.1一起发布的那个）
  * See below for other features (important) / 剩下的看下面（重要）
 
 2016.10.04
@@ -311,9 +322,13 @@ QQ： 1378820676
 
 为了解本作是否具有价值，希望至少捐赠1元作为下载链接咨询金，可在支付后联系本人获取下载链接。
 
-方式A： 支付宝账号： eviluess@qq.com
+方式A：支付宝账号： eviluess@qq.com
 
-方式B： 微信扫码
+方式B：QQ红包： 1378820676
+
+方式C：点击即可通过PayPal支付  [1刀](https://www.paypal.me/Eviluess/1usd) / [2刀](https://www.paypal.me/Eviluess/2usd) / [5刀](https://www.paypal.me/Eviluess/5usd) / [10刀](https://www.paypal.me/Eviluess/10usd)
+
+方式D：微信扫码
 
 ![感谢扫码捐助](https://github.com/eviluess/uem4lass/blob/master/mpay2eviluess.png)
 
