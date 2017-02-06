@@ -17,7 +17,7 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
 #History and Downloads
 
-2017.2.5
+2017.2.6
 
  Download:
  Uploading....
