@@ -23,8 +23,8 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
  Uploading....
 
  * Update Kontakt to v5.6.5 (R2R) / Kontakt 5更新到5.6.5
- * R2R Register Tools coming with Kontakt v5.6.5 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.5一起发布的那个）
  * Fix the issue that closing Kontakt 5.6.x takes very long time and even causes the host application to freeze / 解决了Kontakt 5.6.x退出时拖延很久甚至整死宿主的问题
+ * R2R Register Tools coming with Kontakt v5.6.5 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.5一起发布的那个）
  * Because the above issue is fixed, the default kontakt 5 is set to Kontakt 5.6.5 / 因为解决了上述问题，因此默认的Kontakt版本设定为Kontakt 5.6.5
  * See below for other features (important) / 剩下的看下面（重要）
 
