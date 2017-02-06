@@ -1,15 +1,18 @@
 
 #Native Instruments Kontakt with SymphonicChoirs HD Edition for Windows All
 
-##Intro
+##Intro (Reason Why this Edition is Present) / 简介(该版本存在的理由)
 
+ * Closing 5.6.x will no longer take a long time [Issue of the Official ver] / 解决5.6.x版本开始出现的退出奇慢的问题
  * Kontakt 5.6.5 down to 1.5.3 can be present in one system / Kontakt 5.6.5到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
- 
-#Important for Win10 or Surface / 你用Win10或Surface的一定要看
 
+#PLEASE RUN AS ADMINISTRATOR / 请使用管理员权限运行
+
+#Important for Win10 or Surface / 你用Win10或Surface的一定要看
+ 
 When the setup halts, you should choose NO when it prompts cleaning existing installation. If it still halts, you have to delete the DXis in the folder kontakt2 / 遇到卡死的情况，就在清除旧版的地方选否；再不行的话，就到Kontakt2文件夹中删除那些DXi，我觉得大家应该都不用了，特别是用Win10和Surface那么高端的人群
 
 #History and Downloads
@@ -307,7 +310,7 @@ Kontakt 2.23.dll
 
 希望大家喜欢!!
 
-[感谢国家、感谢父母、感谢DJ家驹、感谢MIDIFAN、感谢NI、感谢H2O、感谢Dynamic、感谢R2R、感谢AIR、感谢VMWare、感谢7z、感谢WinRAR、感谢RamDisk、感谢各种云盘……]
+[感谢国家、感谢父母、感谢电脑音乐迷、感谢DJ家驹、感谢MIDIFAN、感谢NI、感谢H2O、感谢Dynamic、感谢R2R、感谢AIR、感谢Assign、感谢iND、感谢Tracer、感谢VMWare、感谢7z、感谢WinRAR、感谢RamDisk、感谢各种云盘……]
 
 ---------------------
 
