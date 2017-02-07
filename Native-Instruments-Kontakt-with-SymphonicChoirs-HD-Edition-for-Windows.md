@@ -21,7 +21,10 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
  Download:
  
- **Kontact me (See Below) to fetch the download URL**, because it's dynamically changed / 见尾部**联系我获取下载链接**，因为百度云上传失败，目前存在微云，链接不会永久有效
+ URL: [weiyun](https://share.weiyun.com/bc186bb321729e48e617cabd85356f73)
+ Code: LaCdih
+
+ If you failed in download, please **Kontakt me (See Below) to fetch the download URL**, because it's dynamically changed / 如果下载不了，请见尾部**联系我获取下载链接**，因为百度云上传失败，目前存在微云，链接据说不会永久有效
 
  * Update Kontakt to v5.6.5 (R2R) / Kontakt 5更新到5.6.5
  * Fix the issue that closing Kontakt 5.6.x takes very long time and even causes the host application to freeze / 解决了Kontakt 5.6.x退出时拖延很久甚至整死宿主的问题
