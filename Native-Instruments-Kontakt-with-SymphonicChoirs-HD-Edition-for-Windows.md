@@ -7,6 +7,7 @@
  * Kontakt 5.6.5 down to 1.5.3 can be present in one system / Kontakt 5.6.5到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
+ * Only the Full Version is integrated, Not the Player or the Demo verison / 集成的一定是完整版，非Player版也不是Demo版
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
 
 #PLEASE RUN AS ADMINISTRATOR / 请使用管理员权限运行
