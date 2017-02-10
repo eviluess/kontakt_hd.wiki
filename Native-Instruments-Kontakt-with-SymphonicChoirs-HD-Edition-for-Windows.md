@@ -10,7 +10,7 @@
  * Only the Full Versions are integrated, not the Player or the Demo versions / 集成的一定是完整版，非Player版也不是Demo版
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
 
-#PLEASE RUN AS ADMINISTRATOR / 请使用管理员权限运行
+#PLEASE RUN the setup.bat AS ADMINISTRATOR after unpack / 解压后请使用管理员权限运行setup.bat，遇到困惑才请在下文找答案
 
 #Important for Win10 or Surface / 你用Win10或Surface的一定要看
  
