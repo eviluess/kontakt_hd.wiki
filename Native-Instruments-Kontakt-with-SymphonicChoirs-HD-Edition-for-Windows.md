@@ -147,10 +147,13 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
  * 解压下载的到硬盘，推荐放到NTFS分区，最好不要有中文，如: D:\Software\Native Instruments Kontakt HD Edition
 
- * 其中update下的文件是新加的，因为之前没有出Kontakt 5.02，后来做了个升级助手。下载后，解压并覆盖到之前解压的地方替换即可（2012.1.24追加了Symphonic choirs 以及 Word Builder） 
+ * 其中update下的文件（看不到就不用管了）是新加的，因为之前没有出Kontakt 5.02，后来做了个升级助手。下载后，解压并覆盖到之前解压的地方替换即可（2012.1.24追加了Symphonic choirs 以及 Word Builder） 
 
  * 双击setup.bat，是个批处理文件，100%开源，没有任何隐瞒，没有任何后门，高手还可以自行改造
  
+ * 运行后，如果看到如下提示，就点击Agree按钮
+![junction1sttime](http://kontakt-hd.googlecode.com/files/khd_junctionable.png)
+
  * 运行后，首先是语言选择，一般都选2，然后按回车（下同）。林兄有空可以考虑帮我做套繁体中文港台版的试试~
 
  * 如果看到的标题是“Native Instrument Kontakt HD 版速装程序”，那就说明可以真速装；否则，只能假速装，标题对应是“Native Instrument Kontakt 准速装程序（真速装要求Common文件夹所在分区为NTFS”
