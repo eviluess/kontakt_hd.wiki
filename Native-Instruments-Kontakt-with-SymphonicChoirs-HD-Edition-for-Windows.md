@@ -183,7 +183,7 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
  * 安装完成了。此时，由于部分组件没有安装，或者是无法真速装的情况下，会打包有关的文件成7z压缩包，以节省硬盘空间。如果是满足真速装条件的，可以顺手把Kontakt 1 和 2以及Symphonic Choirs给注册了，注意到那个kg是3用的，3个注册工具都是用同一个kg工具。
 
-![kg](http://kontakt-hd.googlecode.com/files/khd_kg.png)
+![kg](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/regtool.png)
 
 如果注册完了，7z还在打包，也不影响Kontakt使用。因为已经装完，如果CPU不是很强劲的可以等待所有文件压缩完，不想等的也可以手动关闭黑窗口，不会造成影响，只是浪费点硬盘空间而已。
 
