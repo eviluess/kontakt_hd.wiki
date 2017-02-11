@@ -153,22 +153,13 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
  
  * 运行后，如果看到如下提示，就点击Agree按钮 ![junction1sttime](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/junction1sttime.png)
 
- * 运行后，首先是语言选择，一般都选2，然后按回车（下同）。
+ * 运行后，首先是语言选择，一般都选中文，因此用键盘输入2，然后按回车（此种操作下同）。
 
- * 如果看到的标题是“Native Instrument Kontakt HD 版速装程序”，那就说明可以真速装；否则，只能假速装，标题对应是“Native Instrument Kontakt 准速装程序（真速装要求Common文件夹所在分区为NTFS”
+ * 如果看到的标题是“Native Instrument Kontakt HD 版**速装**程序”，那就说明可以真速装；否则，只能假速装，标题对应是“Native Instrument Kontakt 准速装程序（真速装要求Common文件夹所在分区为NTFS”
 
-（截图未更新，不影响理解）
-
-![junctionable](http://kontakt-hd.googlecode.com/files/khd_junctionable.png)
-
-![njunctionable](http://kontakt-hd.googlecode.com/files/khd_non_junctionable.png)
-
-
- * 选择1，回车，以安装
+ * 输入1，回车，以安装
 
  * 接下来是选择VST路径，安装程序会扫描各种可能的位置和注册表，并提供给选择。其中[]的表示搜索根据。为了避免麻烦，没有使用字符串比较功能来检查重复的路径。这样可以尽早上传给大家用。
-
-![vstdir](http://kontakt-hd.googlecode.com/files/khd_vstdir.png)
 
 如果没有列举出，只能手动输入，手动输入的方法就是在提示的时候把*文件夹拖放过来*到这个窗口即可
 
@@ -188,7 +179,7 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
  * 如果在非速装条件下，还会提示是安装Kore2的Kontakt 4预置。一般没有装Kore的话就不用装了。有速装条件的默认装上
 
- * 当提示“要安装DXi版吗？”，可根据需要选择了。一般都不装了吧。而且，K3和K4是没有DXi版的。该提问仅限于Sonar用户才有必要纠结。（Solitaire 默认安装）
+ * 当提示“要安装DXi版吗？”，可根据需要选择了。一般都不装了吧。而且，K3和K4是没有DXi版的。该提问仅限于Sonar用户才有必要纠结。
 
  * 安装完成了。此时，由于部分组件没有安装，或者是无法真速装的情况下，会打包有关的文件成7z压缩包，以节省硬盘空间。如果是满足真速装条件的，可以顺手把Kontakt 1 和 2以及Symphonic Choirs给注册了，注意到那个kg是3用的，3个注册工具都是用同一个kg工具。
 
@@ -318,7 +309,7 @@ Kontakt 2.23.dll
 
 希望大家喜欢!!
 
-[感谢国家、感谢父母、感谢电脑音乐迷、感谢DJ家驹、感谢MIDIFAN、感谢NI、感谢H2O、感谢Dynamic、感谢R2R、感谢AIR、感谢Assign、感谢iND、感谢Tracer、感谢VMWare、感谢7z、感谢WinRAR、感谢RamDisk、感谢各种云盘……]
+[感谢国家、感谢父母、感谢电脑音乐迷、感谢DJ家驹、感谢Ken、感谢MIDIFAN、感谢NI、感谢H2O、感谢Dynamic、感谢R2R、感谢AIR、感谢Assign、感谢iND、感谢Tracer、感谢VMWare、感谢7z、感谢WinRAR、感谢RamDisk、感谢各种云盘……]
 
 ---------------------
 
