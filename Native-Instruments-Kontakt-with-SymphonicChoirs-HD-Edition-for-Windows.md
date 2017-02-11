@@ -151,8 +151,7 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
  * 双击setup.bat，是个批处理文件，100%开源，没有任何隐瞒，没有任何后门，高手还可以自行改造
  
- * 运行后，如果看到如下提示，就点击Agree按钮 
-![junction1sttime](https://kontakt-hd.googlecode.com/files/khd_junctionable.png)
+ * 运行后，如果看到如下提示，就点击Agree按钮 ![junction1sttime](https://github.com/eviluess/kontakt-hd/blob/master/khd_junctionable.png)
 
  * 运行后，首先是语言选择，一般都选2，然后按回车（下同）。林兄有空可以考虑帮我做套繁体中文港台版的试试~
 
