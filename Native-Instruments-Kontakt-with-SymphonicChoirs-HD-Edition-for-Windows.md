@@ -143,7 +143,7 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用过的请务必看看他的说明(%temp%\nilv\readme-家驹.txt，文中提到的所有文件文件都在%temp%\nilv下)
 
 
-详细安装说明：
+#详细安装说明：
 
  * 解压下载的到硬盘，推荐放到NTFS分区，最好不要有中文，如: D:\Software\Native Instruments Kontakt HD Edition
 
