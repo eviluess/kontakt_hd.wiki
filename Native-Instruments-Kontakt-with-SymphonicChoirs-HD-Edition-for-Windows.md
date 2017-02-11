@@ -9,6 +9,7 @@
  * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
  * Only the Full Versions are integrated, not the Player or the Demo versions / 集成的一定是完整版，非Player版也不是Demo版
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
+ * Apply Key splitter & RPN Maker / 内置强大的脚本Key Splitter和[RPN Maker](http://www.midifan.net/forum.php?mod=viewthread&tid=219184&highlight=RPN)，分别在Script和Multiscript的HD-Edition分支下
 
 #PLEASE RUN the setup.bat AS ADMINISTRATOR after unpack / 解压后请使用管理员权限运行setup.bat，遇到困惑才请在下文找答案
 
@@ -47,7 +48,6 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
  Download:
  [Baiduyun](http://pan.baidu.com/s/1cJw3Jg) Passcode: 7u1l
-
 
  * Update Kontakt to v5.6.0 (R2R) / Kontakt 5更新到5.6.0
  * Kontakt 5.5.1 is kept, because 5.6.0 is not fully tested / 留有5.5.1，因为5.6.0并未完美测试过
@@ -340,4 +340,3 @@ QQ： 1378820676
 方式D：微信扫码
 
 ![感谢扫码捐助](https://github.com/eviluess/uem4lass/blob/master/mpay2eviluess.png)
-
