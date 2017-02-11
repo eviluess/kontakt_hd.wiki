@@ -20,10 +20,11 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
 2017.2.6
 
- Download:
+ Download / 下载链接:
  
- URL: [weiyun](https://share.weiyun.com/bc186bb321729e48e617cabd85356f73)
- Code: LaCdih
+ URL / 地址: [weiyun](https://share.weiyun.com/bc186bb321729e48e617cabd85356f73)
+
+ Code / 密码: LaCdih
 
  If you failed in download, please **Kontakt me (See Below) to fetch the download URL**, because it's dynamically changed / 如果下载不了，请见尾部**联系我获取下载链接**，因为百度云上传失败，目前存在微云，链接据说不会永久有效
 
