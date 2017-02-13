@@ -11,7 +11,7 @@
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
  * Apply Key splitter & RPN Maker / 内置强大的脚本Key Splitter和[RPN Maker](http://www.midifan.net/forum.php?mod=viewthread&tid=219184&highlight=RPN)，分别在Script和Multiscript的HD-Edition分支下
 
-#PLEASE RUN the setup.bat AS ADMINISTRATOR after unpack / 解压后请使用管理员权限运行setup.bat，遇到困惑才请在下文找答案
+#PLEASE RUN the setup.bat AS ADMINISTRATOR after unpack / 解压后请使用管理员权限运行setup.bat，遇到困惑才请在下文"详细安装说明"处找答案
 
 #Important for Win10 or Surface / 你用Win10或Surface的一定要看
  
