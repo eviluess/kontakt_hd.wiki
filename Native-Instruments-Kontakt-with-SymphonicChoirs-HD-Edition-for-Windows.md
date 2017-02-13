@@ -145,6 +145,8 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
 #详细安装说明：
 
+ * 关闭任何反病毒软件
+
  * 解压下载的到硬盘，推荐放到NTFS分区，**不能有中文**，如: D:\Software\Native Instruments Kontakt HD Edition
 
  * 其中update下的文件（看不到就不用管了）是新加的，因为之前没有出Kontakt 5.02，后来做了个升级助手。下载后，解压并覆盖到之前解压的地方替换即可（2012.1.24追加了Symphonic choirs 以及 Word Builder） 
