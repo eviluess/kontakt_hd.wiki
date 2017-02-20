@@ -6,7 +6,7 @@
  * Closing 5.6.x will no longer take a long time [Issue of the Official ver] / 解决5.6.x版本开始出现的退出奇慢的问题 [官方版本的问题]
  * Kontakt 5.6.5 down to 1.5.3 can be present in one system / Kontakt 5.6.5到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
- * Symphonic Choirs & Word Builder is also integrated / 集成了Symphonic Choirs及Word Builder
+ * Symphonic Choirs & Word Builder is integrated / 集成了Symphonic Choirs及Word Builder，唯一一个Kontakt任何版本都无法完美打开的任意唱词的合唱
  * Only the Full Versions are integrated, not the Player or the Demo versions / 集成的一定是完整版，非Player版也不是Demo版
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
  * Apply Key splitter & RPN Maker / 内置强大的脚本Key Splitter和[RPN Maker](http://www.midifan.net/forum.php?mod=viewthread&tid=219184&highlight=RPN)，分别在Script和Multiscript的HD-Edition分支下
@@ -23,9 +23,9 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
  Download / 下载链接:
  
- URL / 地址: [weiyun](https://share.weiyun.com/bc186bb321729e48e617cabd85356f73)
+ URL / 地址: [http://pan.baidu.com/s/1i5sk9tr](http://pan.baidu.com/s/1i5sk9tr)
 
- Code / 密码: LaCdih
+ Code / 密码: mfol
 
  If you failed in download, please **Kontakt me (See Below) to fetch the download URL**, because it's dynamically changed / 如果下载不了，请见尾部**联系我获取下载链接**，因为百度云上传失败，目前存在微云，链接据说不会永久有效
 
