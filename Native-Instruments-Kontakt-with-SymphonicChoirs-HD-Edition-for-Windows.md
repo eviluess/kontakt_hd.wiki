@@ -167,8 +167,6 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
  * 双击setup.bat，是个批处理文件，100%开源，没有任何隐瞒，没有任何后门，高手还可以自行改造， 每一步都有提示，如果觉得困惑在从这里找答案，一眼能看懂就不用瞎猜疑了
  
- * 运行后，如果看到如下提示，就点击Agree按钮 ![junction1sttime](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/junction1sttime.png)
-
  * 运行后，首先是语言选择，一般都选中文，因此用键盘输入2，然后按回车（此种操作下同）。
 
  * 如果看到的标题是“Native Instrument Kontakt HD 版**速装**程序”，那就说明可以真速装；否则，只能假速装，标题对应是“Native Instrument Kontakt 准速装程序（真速装要求Common文件夹所在分区为NTFS”
