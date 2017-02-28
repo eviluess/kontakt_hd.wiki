@@ -28,7 +28,7 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
  If you failed in download, please **Kontakt me (See Below) to fetch the download URL**, because it's dynamically changed / 如果下载不了，请见尾部**联系我获取下载链接**，
 
  * Update Kontakt to v5.6.6 (R2R) / Kontakt 5更新到5.6.6
- * R2R Register Tools coming with Kontakt v5.6.5 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.5一起发布的那个）
+ * R2R Register Tools coming with Kontakt v5.6.6 is integrated / 集成了R2R的十全大补丸注册机（跟着Kontakt 5.6.6一起发布的那个）
  * Add more explanation to the installation / 安装程序的说明更加详尽
  * See below for other features (important) / 剩下的看下面（重要）
 
