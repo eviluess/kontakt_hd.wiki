@@ -197,7 +197,7 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
  * 安装完成了。此时，由于部分组件没有安装，或者是无法真速装的情况下，会打包有关的文件成7z压缩包，以节省硬盘空间。
 
- * 在这个期间，可以顺手点击一下REGISTER注册Kontakt的音色库。而A是用来注册B的。B是Symphonic Choirs的官方注册工具。如果选择装Kontakt 1 和 2，他们相应的注册工具也会弹出来，一律用A来注册。
+ * 在这个期间，可以顺手点击一下REGISTER注册Kontakt的音色库。而A是用来注册B的。B是Symphonic Choirs的官方注册工具。如果选择装Kontakt 1 和 2，他们相应的注册工具也会弹出来，一律用A来注册。如果你没有EWQL的合唱的音色库，就直接关掉AB即可。
 
 ![kg](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/regtool.png)
 
