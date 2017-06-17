@@ -161,7 +161,17 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
 #详细安装说明：
 
- * 完美卸载之前安装的版本（如果已经是这个HD版，可以不用卸载）。不懂如何卸载的话， 只要简单地删除旧版的插件文件即可，如kontakt 5.dll等，这样可避免安装后，宿主依然用的是旧版文件的问题
+ * 完美卸载之前安装的版本，这里存在两种场景：
+
+   * 如果已经是这个HD版，则在**原来的旧版**中，运行setup，选择卸载即可：
+
+    ![uninstall](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/uninstall.png)
+
+   * 把旧版中的User文件夹，复制或剪切到新版解压后的文件夹中（这样所有自定义的东西都可以跟着过来了）
+
+    ![uninstall](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/user.png)
+
+   * 如果是非这个HD版本，则通过他的安装程序卸载。不懂如何卸载的话，只要简单地删除旧版的插件文件即可，如kontakt 5.dll等，这样可避免安装后，宿主依然用的是旧版文件的问题
 
  * 关闭任何反病毒软件
 
@@ -172,6 +182,8 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
  * 双击setup.bat，是个批处理文件，100%开源，没有任何隐瞒，没有任何后门，高手还可以自行改造， 每一步都有提示，如果觉得困惑在从这里找答案，一眼能看懂就不用瞎猜疑了
  
  * 运行后，首先是语言选择，一般都选中文，因此用键盘输入2，然后按回车（此种操作下同）。
+
+ ![lansel](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/lansel.jpg)
 
  * 如果看到的标题是“Native Instrument Kontakt HD 版**速装**程序”，那就说明可以真速装；否则，只能假速装，标题对应是“Native Instrument Kontakt 准速装程序（真速装要求Common文件夹所在分区为NTFS”
 
