@@ -23,7 +23,7 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
  Download / 下载链接:
 
-链接：https://share.weiyun.com/37e067d76a7f5d45e0df95f4e7c14903 （密码：v3LreP）
+链接：https://share.weiyun.com/85d7a759565b68d5bb3eabb630a2542e （密码：NRNJps）
 
 
 2017.2.28
