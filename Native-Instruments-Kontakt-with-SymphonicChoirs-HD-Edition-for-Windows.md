@@ -172,11 +172,11 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
    * 如果已经是这个HD版，则在**原来的旧版**中，运行setup，选择卸载即可：
 
-    ![uninstall](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/uninstall.png)
+    ![uninstall](https://github.com/eviluess/kontakt_hd/raw/master/uninstall.png)
 
    * 把旧版中的User文件夹，复制或剪切到新版解压后的文件夹中（这样所有自定义的东西都可以跟着过来了）
 
-    ![uninstall](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/user.png)
+    ![uninstall](https://github.com/eviluess/kontakt_hd/raw/master/user.png)
 
    * 如果是非这个HD版本，则通过他的安装程序卸载。不懂如何卸载的话，只要简单地删除旧版的插件文件即可，如kontakt 5.dll等，这样可避免安装后，宿主依然用的是旧版文件的问题
 
@@ -190,7 +190,7 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
  
  * 运行后，首先是语言选择，一般都选中文，因此用键盘输入2，然后按回车（此种操作下同）。
 
- ![lansel](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/lansel.jpg)
+ ![lansel](https://github.com/eviluess/kontakt_hd/raw/master/lansel.jpg)
 
  * 如果看到的标题是“Native Instrument Kontakt HD 版**速装**程序”，那就说明可以真速装；否则，只能假速装，标题对应是“Native Instrument Kontakt 准速装程序（真速装要求Common文件夹所在分区为NTFS”
 
@@ -222,7 +222,7 @@ Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用�
 
  * 在这个期间，可以顺手点击一下REGISTER注册Kontakt的音色库。而A是用来注册B的。B是Symphonic Choirs的官方注册工具。如果选择装Kontakt 1 和 2，他们相应的注册工具也会弹出来，一律用A来注册。如果你没有EWQL的合唱的音色库，就直接关掉AB即可。
 
-![kg](https://raw.githubusercontent.com/eviluess/kontakt_hd/master/regtool.png)
+![kg](https://github.com/eviluess/kontakt_hd/raw/master/regtool.png)
 
 如果注册完了，7z还在打包，也不影响Kontakt使用。因为已经装完，如果CPU不是很强劲的可以等待所有文件压缩完，不想等的也可以手动关闭黑窗口，不会造成影响，只是浪费点硬盘空间而已。黑窗口自动消失意味着打包已经完成，整个安装完美结束。
 
