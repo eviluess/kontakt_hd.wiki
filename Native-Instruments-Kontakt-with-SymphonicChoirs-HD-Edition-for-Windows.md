@@ -20,7 +20,8 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 #History and Downloads / 更新履历与下载链接
 
 
-2017.7.05 (5.6.8)
+2017.10.1 (v5.6.8)
+
  Download / 下载链接:
 
 https://share.weiyun.com/85d7a759565b68d5bb3eabb630a2542e
