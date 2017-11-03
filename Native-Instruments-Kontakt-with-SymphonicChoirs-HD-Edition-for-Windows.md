@@ -1,6 +1,10 @@
 
 #Native Instruments Kontakt with SymphonicChoirs HD Edition for Windows All
 
+## ANNOUNCE
+
+ * Because R2R Released 5.7.1 Portable, which supports parallel installation, the integration rule is under consideration. This edition might keep to 5.6.8 until a proper integration method is found. / 由于R2R放出了5.7.1的便携版，且支持平行安装。因此和现有版本的集成规则不明朗之前，暂时不会发布新的集成版。
+
 ##Intro (Reason Why this Edition is Present) / 简介(该版本存在的理由)
 
  * Closing 5.6.x will no longer take a long time [Issue of the Official ver] / 解决5.6.x版本开始出现的退出奇慢的问题 [官方版本的问题]
