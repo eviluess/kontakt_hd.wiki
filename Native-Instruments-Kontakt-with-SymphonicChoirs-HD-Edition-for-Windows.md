@@ -3,12 +3,12 @@
 
 ## ANNOUNCEMENT / 公告
 
- * Because R2R Released 5.7.1 Portable, which supports parallel installation, the integration rule is under consideration. This edition might keep to 5.6.8 until a proper integration method is found. / 由于R2R放出了5.7.1的便携版，且支持平行安装。因此和现有版本的集成规则不明朗之前，暂时不会发布新的集成版。
+ *  This package can work with the Portable version of 5.7.x. / 该版本不会影响5.7.x便携版的使用，支持5.7.3自带的版本切换功能。
 
 ##Intro (Reason Why this Edition is Present) / 简介(该版本存在的理由)
 
  * Closing 5.6.x will no longer take a long time [Issue of the Official ver] / 解决5.6.x版本开始出现的退出奇慢的问题 [官方版本的问题]
- * Kontakt 5.6.8 down to 1.5.3 can be present in one system / Kontakt 5.6.8到1.5.3都能同时装在一个系统上
+ * Kontakt 5.7.3 (5.6.8 for x86) down to 1.5.3 can be present in one system / Kontakt 5.7.3 (5.6.8是32位的)到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is integrated (Library Not Included) / 集成了Symphonic Choirs及Word Builder，唯一一个Kontakt任何版本都无法完美打开的任意唱词的合唱(不包含音色库)
  * Only the Full Versions are integrated, not the Player or the Demo versions / 集成的一定是完整版，非Player版也不是Demo版
@@ -23,6 +23,8 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 
 #History and Downloads / 更新履历与下载链接
 
+2018.3.3 (v5.7.3)
+链接：https://pan.baidu.com/s/1ggX7Pn1 密码：8g5g
 
 2017.10.1 (v5.6.8)
 
