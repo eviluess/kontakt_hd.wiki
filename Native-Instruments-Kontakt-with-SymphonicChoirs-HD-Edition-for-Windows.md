@@ -27,9 +27,11 @@ When the setup halts, you should choose NO when it prompts cleaning existing ins
 #History and Downloads / 更新履历与下载链接
 
 2018.11.15 (v6.0.2)
+
 链接：https://pan.baidu.com/s/1Fd8anRunoX5-iJUtc6zCBA  密码：zkpz
 
 2018.3.3 (v5.7.3)
+
 链接：https://pan.baidu.com/s/1ggX7Pn1 密码：8g5g
 
 2017.10.1 (v5.6.8)
