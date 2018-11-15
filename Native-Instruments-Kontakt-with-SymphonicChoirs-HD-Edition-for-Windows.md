@@ -3,7 +3,7 @@
 
 ## ANNOUNCEMENT / 公告
 
- *  This package can work with the Portable version of Kontakt. / 该版本不会影响5.7.x便携版的使用，支持便携版自带的版本切换功能。
+ *  This package can work with the Portable version of Kontakt. / 该版本不会影响便携版的使用，支持便携版自带的版本切换功能。
 
 ##Intro (Reason Why this Edition is Present) / 简介(该版本存在的理由)
 
