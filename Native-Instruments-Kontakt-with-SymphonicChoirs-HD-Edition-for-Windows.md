@@ -370,6 +370,8 @@ Kontakt 2.23.dll
  
  * ~~加入了Kontakt 5升级助手，今后Kontakt 5自己升级了，可以使用该工具自动回收新版Kontakt 5的文件到HD中。今后重装系统的时候，直接安装即可变成新版！请根据提示操作即可。~~
 
+* 如果需要Kontakt 5.6.8之前的Kontakt 5 VST/AAX版本，请下载相应历史版本，并把kontakt5\vstvar里头的文件夹复制到最新版的kontakt5\VST32或kontakt5\VST64中即可
+
 其他没有变动，请没有用过dj家驹的朋友再看dj家驹写的ReadMe
 
 希望大家喜欢!!
