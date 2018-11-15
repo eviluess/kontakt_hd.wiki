@@ -1,5 +1,5 @@
 
-#Native Instruments Kontakt with SymphonicChoirs HD Edition for Windows All
+# Native Instruments Kontakt with SymphonicChoirs HD Edition for Windows All
 
 ## ANNOUNCEMENT / 公告
 
@@ -15,16 +15,16 @@
  * Can be installed on All versions of Windows / 可装在所有Windows系统上
  * Apply Key splitter & RPN Maker / 内置强大的脚本Key Splitter和[RPN Maker](http://www.midifan.net/forum.php?mod=viewthread&tid=219184&highlight=RPN)，分别在Script和Multiscript的HD-Edition分支下
 
-#PLEASE RUN the setup.bat AS ADMINISTRATOR after unpack / 解压后请使用管理员权限运行setup.bat，遇到困惑才请在下文"详细安装说明"处找答案
+# PLEASE RUN the setup.bat AS ADMINISTRATOR after unpack / 解压后请使用管理员权限运行setup.bat，遇到困惑才请在下文"详细安装说明"处找答案
 
-#Important for Win10 or Surface / 你用Win10或Surface的一定要看
+# Important for Win10 or Surface / 你用Win10或Surface的一定要看
  
 When the setup halts, you should choose NO when it prompts cleaning existing installation. If it still halts, you have to delete the DXis in the folder kontakt2 / 遇到卡死的情况，就在清除旧版的地方选否；再不行的话，就到Kontakt2文件夹中删除那些DXi，我觉得大家应该都不用了，特别是用Win10和Surface那么高端的人群
 
 ![uninstall](https://github.com/eviluess/kontakt_hd/raw/master/Kontakt1-6.png)
 
 
-#History and Downloads / 更新履历与下载链接
+# History and Downloads / 更新履历与下载链接
 
 2018.11.15 (v6.0.2)
 
@@ -139,7 +139,7 @@ SHA1: 3AD1D3AE519F67FC2B6484F6979D93E9FD80F15D
 2013.10.25
  
  * Upgrade Kontakt to 5.21 / Kontakt5更新到5.21
- * Update helper supports repacking the AAX plug-ins / 升级助手支持AAX插件的回笼打包
+ * ~~Update helper supports repacking the AAX plug-ins / 升级助手支持AAX插件的回笼打包~~
  * Kontakt2 trash files will be deleted when you choose to uninstall / 卸载操作默认清空Kontakt2垃圾文件
  * Install DXi plug-ins by default / 默认安装DXi （因为空间浪费差不多，不再提供选择以减少安装时纠结时间）
  * Will not install the Kontakt 2 plug-ins in the Kontakt 2.xx pattern / 取消Kontakt2.11形式安装的支持，因为在Noah时代到现在已经经历了多时，若还有老工程使用旧版形式的命名，应该就是没有什么强烈的愿望想要移植旧版工程到新版了，因此不再提供选择以减少安装时纠结时间
@@ -153,7 +153,7 @@ SHA1: 3AD1D3AE519F67FC2B6484F6979D93E9FD80F15D
  * 加入了 Symphonic Choirs & Word Builder
 
 2012.1.23
- * Add Kontakt 5 Update Helper / 加入Kontakt 5升级助手
+ * ~~Add Kontakt 5 Update Helper / 加入Kontakt 5升级助手~~
 
 2012.1.21
  * Add Kontakt 5 / 加入Kontakt 5的支持
@@ -192,7 +192,7 @@ SHA1: 3AD1D3AE519F67FC2B6484F6979D93E9FD80F15D
 Kontakt的各个版本dj家驹已经说得很清楚了，希望之前没有用过的请务必看看他的说明(%temp%\nilv\readme-家驹.txt，文中提到的所有文件文件都在%temp%\nilv下)
 
 
-#详细安装说明：
+# 详细安装说明：
 
  * 完美卸载之前安装的版本，这里存在两种场景：
 
@@ -368,7 +368,7 @@ Kontakt 2.23.dll
 
  * 原来在系统盘的比如用Ilya Efimov Nylon Guitar的资源文件，在支持速装的情况下，也会移动到安装路径，并且双重映射，不会Kontakt4一份，Kontakt5一份，有效节省空间
  
- * 加入了Kontakt 5升级助手，今后Kontakt 5自己升级了，可以使用该工具自动回收新版Kontakt 5的文件到HD中。今后重装系统的时候，直接安装即可变成新版！请根据提示操作即可。 
+ * ~~加入了Kontakt 5升级助手，今后Kontakt 5自己升级了，可以使用该工具自动回收新版Kontakt 5的文件到HD中。今后重装系统的时候，直接安装即可变成新版！请根据提示操作即可。~~
 
 其他没有变动，请没有用过dj家驹的朋友再看dj家驹写的ReadMe
 
