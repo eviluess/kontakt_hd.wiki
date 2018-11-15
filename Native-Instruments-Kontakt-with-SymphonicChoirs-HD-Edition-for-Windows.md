@@ -21,6 +21,9 @@
  
 When the setup halts, you should choose NO when it prompts cleaning existing installation. If it still halts, you have to delete the DXis in the folder kontakt2 / 遇到卡死的情况，就在清除旧版的地方选否；再不行的话，就到Kontakt2文件夹中删除那些DXi，我觉得大家应该都不用了，特别是用Win10和Surface那么高端的人群
 
+![uninstall](https://github.com/eviluess/kontakt_hd/raw/master/Kontakt1-6.png)
+
+
 #History and Downloads / 更新履历与下载链接
 
 2018.3.3 (v5.7.3)
