@@ -8,7 +8,7 @@
 ## Intro (Reason Why this Edition is Present) / 简介(该版本存在的理由)
 
  * Closing 5.6.x will no longer take a long time [Issue of the Official ver] / 解决5.6.x版本开始出现的退出奇慢的问题 [官方版本的问题]
- * Kontakt 6.1.0 down to 1.5.3 can be present in one system / Kontakt 6.1.0 到1.5.3都能同时装在一个系统上
+ * Kontakt 6.2.1 down to 1.5.3 can be present in one system / Kontakt 6.2.1 到1.5.3都能同时装在一个系统上
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is integrated (Library Not Included) / 集成了Symphonic Choirs及Word Builder，唯一一个Kontakt任何版本都无法完美打开的任意唱词的合唱(不包含音色库)
  * Only the Full Versions are integrated, not the Player or the Demo versions / 集成的一定是完整版，非Player版也不是Demo版
@@ -17,14 +17,14 @@
 
 # PLEASE RUN the setup.bat AS ADMINISTRATOR after unpack / 解压后请使用管理员权限运行setup.bat，遇到困惑才请在下文"详细安装说明"处找答案
 
-# Important for Win10 or Surface / 你用Win10或Surface的一定要看
- 
-When the setup halts, you should choose NO when it prompts cleaning existing installation. If it still halts, you have to delete the DXis in the folder kontakt2 / 遇到卡死的情况，就在清除旧版的地方选否；再不行的话，就到Kontakt2文件夹中删除那些DXi，我觉得大家应该都不用了，特别是用Win10和Surface那么高端的人群
-
-![uninstall](https://github.com/eviluess/kontakt_hd/raw/master/Kontakt1-6.png)
-
 
 # History and Downloads / 更新履历与下载链接
+
+2020.1.30 (v6.2.1)
+
+ * Fix Win10 installer halt issue [And Kontakt 2.23 DXi won't be installed under Win10] / 解决Win10下安装器某些操作会卡死的问题，同时Kontakt 2.23 DXi不再在Win10下被安装
+
+链接:https://pan.baidu.com/s/1te97Fu3ocT4ioyxnlWsOdA 提取码:7c6a
 
 2019.8.17 (v6.1.1)
 
