@@ -1,11 +1,11 @@
 
-# Native Instruments Kontakt with SymphonicChoirs HD Edition for Windows All
+# Native Instruments Kontakt with SymphonicChoirs HD Edition for **Windows** All
 
 ## ANNOUNCEMENT / 公告
 
  *  This package can work with the Portable version of Kontakt. / 该版本不会影响便携版的使用，支持便携版自带的版本切换功能。
 
-## Intro (Reason Why this Edition is Present) / 简介(该版本存在的理由)
+## Intro (Reasons Why this Edition is Present) / 简介(该版本存在的理由)
 
  * Closing 5.6.x will no longer take a long time [Issue of the Official ver] / 解决5.6.x版本开始出现的退出奇慢的问题 [官方版本的问题]
  * Kontakt 6.2.1 down to 1.5.3 can be present in one system / Kontakt 6.2.1 到1.5.3都能同时装在一个系统上
