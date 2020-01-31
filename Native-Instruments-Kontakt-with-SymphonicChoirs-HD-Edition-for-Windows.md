@@ -24,7 +24,7 @@
 
  * Fix Win10 installer halt issue [And Kontakt 2.23 DXi won't be installed under Win10] / 解决Win10下安装器某些操作会卡死的问题，同时Kontakt 2.23 DXi不再在Win10下被安装
 
-链接:https://pan.baidu.com/s/1te97Fu3ocT4ioyxnlWsOdA 提取码:7c6a
+链接：https://pan.baidu.com/s/1IiCGgW1Inxd2pV0O0Y0ijg 提取码：l5u6
 
 2019.8.17 (v6.1.1)
 
