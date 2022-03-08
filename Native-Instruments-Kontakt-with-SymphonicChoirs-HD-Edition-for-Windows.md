@@ -22,7 +22,7 @@
 
 2022.3.8 (v6.7.0)
 
-链接：https://pan.baidu.com/s/1anz1y1q3cA-InTzsnEOyFw?pwd=evik 提取码：evik
+链接：https://pan.baidu.com/s/1anz1y1q3cA-InTzsnEOyFw?pwd=evik
 
 2021.10.15 (v6.6.1)
 
