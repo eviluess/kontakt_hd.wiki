@@ -4,11 +4,13 @@
 ## ANNOUNCEMENT / 公告
 
  *  This package can work with the Portable version of Kontakt. / 该版本不会影响便携版的使用，支持便携版自带的版本切换功能。
+ *  The latest 6.7.x has a lot of DEMO libraries even though I followed the instruction from R2R. Please use 6.6.1 until this issue is fixed. / 6.7.x出现大量DEMO音色库，建议暂时使用6.6.1。
+ *  This package is for transferring old projects to use the latest Kontakt, if you don't have this needs, you might use any release of latest Kontakt. / 该版本主要提供使用了旧版Kontakt的工程打开，以便转到新的Kontakt上，如果之前那么久都没这样用过，大概率是无此需求，建议直接使用任意其他新的kontakt版本。
 
 ## Intro (Reasons Why this Edition is Present) / 简介(该版本存在的理由)
 
  * Closing 5.6.x will no longer take a long time [Issue of the Official ver] / 解决5.6.x版本开始出现的退出奇慢的问题 [官方版本的问题]
- * Kontakt 6.7.0 down to 1.5.3 can be present in one system / Kontakt 6.7.0 到1.5.3都能同时装在一个系统上， 32位目前最高是6.5.2
+ * Kontakt 6.6.1 down to 1.5.3 can be present in one system / Kontakt 6.6.1 到1.5.3都能同时装在一个系统上， 32位目前最高是6.5.2
  * Re-used contents are linked together via junction technology when possible to reduce disk usage and installation time/ 复用资源在条件成熟时通过Junction技术链接来降低磁盘占用以及安装时间
  * Symphonic Choirs & Word Builder is integrated (Library Not Included) / 集成了Symphonic Choirs及Word Builder，唯一一个Kontakt任何版本都无法完美打开的任意唱词的合唱(不包含音色库)
  * Only the Full Versions are integrated, not the Player or the Demo versions / 集成的一定是完整版，非Player版也不是Demo版
@@ -19,6 +21,12 @@
 
 
 # History and Downloads / 更新履历与下载链接
+
+(Please download 6.6.1 if you find libraries are **DEMO** / 如果音色DEMO了请考虑下载6.6.1的版本)
+
+2022.4.11 (v6.7.1)
+
+链接：https://pan.baidu.com/s/1RHir8syfk7iH5x3aWUGj3g?pwd=evik 
 
 2022.3.8 (v6.7.0)
 
