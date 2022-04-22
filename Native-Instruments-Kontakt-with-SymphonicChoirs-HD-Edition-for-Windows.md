@@ -404,7 +404,7 @@ Kontakt 2.23.dll
 
 希望大家喜欢!!
 
-[感谢国家、感谢父母、感谢电脑音乐迷、感谢DJ家驹、感谢Ken、感谢MIDIFAN、感谢NI、感谢H2O、感谢Dynamic、感谢R2R、感谢AIR、感谢Assign、感谢iND、感谢Tracer、感谢VMWare、感谢7z、感谢WinRAR、感谢RamDisk、感谢Beyond Compare、感谢各种云盘……]
+[感谢国家、感谢父母、感谢电脑音乐迷、感谢DJ家驹、感谢Ken、感谢MIDIFAN、感谢NI、感谢H2O、感谢Dynamic、感谢R2R、感谢AIR、感谢Assign、感谢iND、感谢Tracer、感谢VMWare、感谢7z、感谢WinRAR、感谢RamDisk、感谢Beyond Compare、感谢bobdule、感谢各种云盘……]
 
 ---------------------
 
