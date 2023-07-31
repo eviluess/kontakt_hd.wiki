@@ -434,3 +434,5 @@ QQ： 1378820676
 方式D：微信扫码
 
 ![感谢扫码捐助](https://github.com/eviluess/uem4lass/raw/master/mpay2eviluess.png)
+
+如果无法显示二维码导致无法捐赠，可对上述**所有**的视频进行点赞、投币、收藏、转发和关注，并截图为证。
