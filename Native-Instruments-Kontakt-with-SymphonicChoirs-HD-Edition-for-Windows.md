@@ -435,4 +435,20 @@ QQ： 1378820676
 
 ![感谢扫码捐助](https://github.com/eviluess/uem4lass/raw/master/mpay2eviluess.png)
 
-如果无法显示二维码导致无法捐赠，可对上述**所有**的视频进行点赞、投币、收藏、转发和关注，并截图为证。
+如果无法显示二维码导致无法捐赠，可对下列**所有**的视频进行点赞、投币、收藏、转发和关注，并截图为证。
+
+Kontakt加载LASS2工程workthrough视频Demo：
+
+https://www.bilibili.com/video/av34462624/
+
+分流： http://v.qq.com/page/i/d/y/i03095lm1dy.html
+
+Kontakt加载Lass2的乐谱Tracking视频供观赏：
+
+https://www.bilibili.com/video/av35105495
+
+分流： http://www.acfun.cn/v/ac3858984
+
+流行歌demo，所有乐器都是用Kontakt加载的：
+
+https://www.bilibili.com/video/av35368186
